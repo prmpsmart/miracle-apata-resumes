@@ -5,7 +5,7 @@ Akure, Nigeria (WAT, UTC+1) · Remote · Open to remote roles
 
 ## Summary
 
-Software engineer who ships end to end across **backend, mobile, and desktop**: FastAPI and Node.js services, Flutter apps live on the App Store and Play Store, and PySide6/SwiftUI desktop software used by universities and academies. Self-taught from Python in 2018/2019; freelance since 2020, working remotely with teams in Nigeria, Canada, Spain, and the USA. Early member of a young software company, where I own backend and lead mobile across client projects.
+Software engineer who ships end to end across **backend, mobile, and desktop**: FastAPI and Node.js services, Flutter apps live on the App Store and Play Store, and PySide6/SwiftUI desktop software used by universities and academies. Self-taught from Python in 2018/2019; freelance since 2020, working remotely with teams in Nigeria, Spain, and the USA. Early member of a young software company, where I own backend and lead mobile across client projects.
 
 ## Technical Skills
 
@@ -20,10 +20,6 @@ Software engineer who ships end to end across **backend, mobile, and desktop**: 
 ## Experience
 
 _All engagements are remote and held concurrently._
-
-**Backend Engineer (Contract)** · [Jorly](https://dev.flyjorly.com) · Canada (Remote) · _May 2026 – Present_
-
-- Building the Jorly travel-booking API in FastAPI: Sabre-backed flight, hotel and car search (domestic and international), Paystack/Flutterwave payments, Redis, and Celery. In development.
 
 **Senior Mobile & Backend Engineer** · [Jodna Technologies](https://jodnatechnologies.com) · Port Harcourt, Nigeria (Remote) · _Dec 2024 – Present_
 
@@ -58,7 +54,6 @@ _All engagements are remote and held concurrently._
 - **[Tywn](https://home.twynapp.org/)** (formerly TrackWeNg) — Flutter safety app: live location sharing, group chat, one-tap emergency alerts, background geolocation, and a home-screen widget.
 - **[Sentinel](https://sentinelsoftware.live)** — Flutter access-management app: QR visitor check-in/out, scoped sub-profiles, real-time announcements.
 - **OxyTrack** ([HealthPort Africa](https://healthportafrica.com)) — Flutter app tracking medical oxygen cylinders through their full lifecycle with QR and NFC identification and audit workflows.
-- **[Jorly](https://dev.flyjorly.com)** _(in development)_ — Travel-booking API: FastAPI backend for flights, hotels and cars through Sabre, with Paystack and Flutterwave payments, Redis, and Celery.
 - **[PriceGrid](https://github.com/prmpsmart/price-grid)** _(personal)_ — FastAPI, PostgreSQL, Redis: decoupled pub/sub spike alerts, cached reads, RBAC, unit and integration tests.
 - **[SnapGrade](https://github.com/prmpsmart/snapgrade)** _(personal)_ — PySide6 + OpenCV app that generates, scans, and grades multiple-choice sheets via OMR.
 
