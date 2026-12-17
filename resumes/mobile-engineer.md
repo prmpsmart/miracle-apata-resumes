@@ -55,13 +55,13 @@ _All engagements are remote and held concurrently._
 - Instant dispatch of delivery requests, live GPS tracking with a foreground service, earnings wallet, chat, and online payment collection via payment link.
 - _Flutter, Provider, get_it, Dio, Google Maps, Geolocator, Firebase Cloud Messaging_
 
-**[Vaultify](https://vaultify.africa)** — Smart estate management ([App Store](https://apps.apple.com/ng/app/vaultify-estate-app/id6751677794))
+**[Vaultify](https://vaultify.africa)** — Smart estate management ([App Store](https://apps.apple.com/ng/app/vaultify-estate-app/id6751677794) · [Play Store](https://play.google.com/store/apps/details?id=africa.vaultify.app))
 
 - Wallet, bill payments (airtime, data, cable, electricity), and service charges via Paystack; QR virtual IDs and access codes verified at the gate.
 - Real-time resident–security chat (Socket.IO) and FCM push notifications; leading a refactor from legacy controllers to per-feature repositories.
 - _Flutter, GetX, Socket.IO, Paystack, FCM, Secure Storage_
 
-**[Tywn](https://home.twynapp.org/)** (formerly TrackWeNg) — Real-time safety and location sharing ([App Store](https://apps.apple.com/us/app/tywn-formerly-trackweng/id6741412135) · [Play Store](https://play.google.com/store/apps/details?id=com.wetrack.ng))
+**[Tywn](https://home.twynapp.org/)** (formerly TrackWeNg) — Real-time safety and location sharing ([App Store](https://apps.apple.com/ng/app/tywn-formerly-trackweng/id6741412135) · [Play Store](https://play.google.com/store/apps/details?id=com.wetrack.ng))
 
 - Continuous background geolocation with battery-optimized services and a home-screen widget; one-tap emergency alerts that broadcast live location.
 - "Cliques" group chat over Socket.IO; privacy-focused permission handling including iOS App Tracking Transparency.
