@@ -21,6 +21,11 @@ Senior mobile engineer building production **Flutter** apps (plus Kotlin, Swift,
 
 _All engagements are remote and held concurrently._
 
+**Mobile Engineer (Contract)** · [Sucex Marketplace](https://sucexmarket.com) · Port Harcourt, Nigeria (Remote) · _Nov 2026 – Present_
+
+- Sole mobile developer of two live **Flutter** apps (iOS and Android) for a hyper-local e-commerce and last-mile delivery platform: the customer app **Sucex Marketplace** and the courier app **Sucex Delivery: Rider App**.
+- Customise and maintain both apps and handle their store deployment; wrote backend requirement and review reports for the API team.
+
 **Senior Mobile Engineer** · [Jodna Technologies](https://jodnatechnologies.com) · Port Harcourt, Nigeria (Remote) · _Dec 2024 – Present_
 
 - Early member of a young software company delivering client projects; started on backend, then moved into leading mobile development.
@@ -39,6 +44,16 @@ _All engagements are remote and held concurrently._
 - Built and maintained production Flutter apps for Android and iOS across multiple client projects, with modular codebases and integration tests.
 
 ## Featured Apps
+
+**[Sucex Marketplace](https://sucexmarket.com)** — Hyper-local shopping and doorstep delivery ([App Store](https://apps.apple.com/us/app/sucex-marketplace/id6844762053) · [Play Store](https://play.google.com/store/apps/details?id=com.sucexmarket.app))
+
+- Per-branch catalog, cart and checkout, wallet and loyalty, coupons, in-app chat, and live order tracking on Google Maps; Google, Apple, and Facebook sign-in; Arabic, Bengali, and English localization.
+- _Flutter, Provider, get_it, go_router, Dio, Drift, Google Maps, Firebase (FCM, Auth)_
+
+**[Sucex Delivery: Rider App](https://sucexmarket.com)** — Courier and fleet logistics app for bikes, cars, and vans ([App Store](https://apps.apple.com/us/app/sucex-delivery-rider-app/id6844771228) · [Play Store](https://play.google.com/store/apps/details?id=com.sucexmarket.delivery))
+
+- Instant dispatch of delivery requests, live GPS tracking with a foreground service, earnings wallet, chat, and online payment collection via payment link.
+- _Flutter, Provider, get_it, Dio, Google Maps, Geolocator, Firebase Cloud Messaging_
 
 **[Vaultify](https://vaultify.africa)** — Smart estate management ([App Store](https://apps.apple.com/ng/app/vaultify-estate-app/id6751677794))
 

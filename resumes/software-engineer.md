@@ -21,6 +21,10 @@ Software engineer who ships end to end across **backend, mobile, and desktop**: 
 
 _All engagements are remote and held concurrently._
 
+**Mobile Engineer (Contract)** · [Sucex Marketplace](https://sucexmarket.com) · Port Harcourt, Nigeria (Remote) · _Nov 2026 – Present_
+
+- Sole mobile developer of two live **Flutter** apps (iOS and Android): Sucex Marketplace (customer shopping, live order tracking, wallet and loyalty) and Sucex Delivery: Rider App (dispatch, GPS tracking, earnings, payment collection). Customise, maintain, and deploy both to the stores.
+
 **Senior Mobile & Backend Engineer** · [Jodna Technologies](https://jodnatechnologies.com) · Port Harcourt, Nigeria (Remote) · _Dec 2024 – Present_
 
 - Early member of a young software company delivering client projects; started by owning all backend work, then took over mobile development alongside it.
@@ -50,6 +54,8 @@ _All engagements are remote and held concurrently._
 
 ## Selected Projects
 
+- **[Sucex Marketplace](https://apps.apple.com/us/app/sucex-marketplace/id6844762053)** ([Play Store](https://play.google.com/store/apps/details?id=com.sucexmarket.app)) — Flutter hyper-local shopping app: per-branch catalog, wallet and loyalty, chat, and live order tracking on Google Maps.
+- **[Sucex Delivery: Rider App](https://apps.apple.com/us/app/sucex-delivery-rider-app/id6844771228)** ([Play Store](https://play.google.com/store/apps/details?id=com.sucexmarket.delivery)) — Flutter courier app: instant dispatch, background GPS tracking, earnings wallet, and payment-link collection.
 - **[Vaultify](https://vaultify.africa)** — Flutter estate-management app: Paystack wallet and bill payments, QR access codes, and real-time resident–security chat (Socket.IO).
 - **[Tywn](https://home.twynapp.org/)** (formerly TrackWeNg) — Flutter safety app: live location sharing, group chat, one-tap emergency alerts, background geolocation, and a home-screen widget.
 - **[Sentinel](https://sentinelsoftware.live)** — Flutter access-management app: QR visitor check-in/out, scoped sub-profiles, real-time announcements.
