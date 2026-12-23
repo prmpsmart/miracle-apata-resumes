@@ -22,6 +22,7 @@ RESUME_FILES = [
     RESUMES_DIR / "desktop-engineer.md",
     RESUMES_DIR / "software-engineer.md",
     RESUMES_DIR / "python-engineer.md",
+    RESUMES_DIR / "academic.md",
 ]
 
 # Extra pandoc/typst styling. `margin.x`/`margin.y` use pandoc's dotted -V

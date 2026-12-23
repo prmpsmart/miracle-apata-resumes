@@ -36,6 +36,7 @@ I care about software that:
 | 🐍 Python Engineer   | [resumes/python-engineer.md](./resumes/python-engineer.md)       | Python across backend APIs (FastAPI/Django) and PySide6 desktop apps    |
 | 🖥️ Desktop Developer  | [resumes/desktop-engineer.md](./resumes/desktop-engineer.md)     | PySide6 and SwiftUI-based apps for Windows and macOS                    |
 | 💻 Software Engineer  | [resumes/software-engineer.md](./resumes/software-engineer.md)   | Full-stack and systems development with cross-platform expertise        |
+| 🎓 Academic / Graduate | [resumes/academic.md](./resumes/academic.md)                     | Education-first resume for graduate and trainee programmes              |
 
 Each resume is also available as a two-page PDF in [`pdfs/`](./pdfs) (`Miracle-Apata-<Role>.pdf`), regenerated from the Markdown via `generate_pdfs.py`. For projects, case studies, and live apps, see the portfolio at [prmpsmart.github.io](https://prmpsmart.github.io).
 
